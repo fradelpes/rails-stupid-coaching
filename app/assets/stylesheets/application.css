@@ -8,3 +8,33 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+body {
+  padding: 30px;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+blockquote.user-question {
+  border-left: 4px solid #ccc;
+  padding: 10px 20px;
+  margin: 20px 0;
+  color: #333;
+}
+
+blockquote.coach-answer {
+  background-color: #fefde0;
+  border-left: 4px solid #e0d800;
+  padding: 10px 20px;
+  margin: 20px 0;
+}
+
+blockquote em {
+  display: block;
+  margin-top: 8px;
+  color: #666;
+}
